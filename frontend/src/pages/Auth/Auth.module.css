@@ -4,7 +4,7 @@
 .auth {
   min-height: 100vh;
   display: flex;
-  flex-direction: column;
+  flex-direction: column-reverse;
   background-color: var(--background);
 }
 
@@ -186,6 +186,7 @@
   display: flex;
   align-items: center;
   gap: 1rem;
+  flex-wrap: wrap; /* ← allow wrapping instead of forcing one line */
 }
 
 .auth__infoAvatars {
@@ -396,6 +397,13 @@
   border: 1px solid #bbf7d0;
   border-radius: var(--radius-md);
   line-height: 1.5;
+}
+
+.auth__passwordHint {
+  margin: -0.75rem 0 0;
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  line-height: 1.45;
 }
 
 /* Buttons */
